@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://n7khuxi666r7"]
+
+[ext_resource type="PackedScene" uid="uid://bhdrhvigh1psh" path="res://scenes/pawn.tscn" id="1_nnsk1"]
+[ext_resource type="Texture2D" uid="uid://iln57mp61lhe" path="res://sprites/aseprite-files/world.png" id="1_rwgxs"]
+[ext_resource type="PackedScene" uid="uid://b3lk8760v23dw" path="res://scenes/camera_rig.tscn" id="2_rwgxs"]
+[ext_resource type="PackedScene" uid="uid://dtc8t42r1qf4x" path="res://scenes/pawn_manager.tscn" id="3_4wyf3"]
+[ext_resource type="PackedScene" uid="uid://ddgqymkicsloa" path="res://scenes/game_manager.tscn" id="5_71j4m"]
+
+[node name="World" type="Node2D" unique_id=1567554454]
+
+[node name="Ground" type="Sprite2D" parent="." unique_id=1477547960]
+texture = ExtResource("1_rwgxs")
+
+[node name="CameraRig" parent="." unique_id=364093563 instance=ExtResource("2_rwgxs")]
+
+[node name="PawnManager" parent="." unique_id=1431870210 instance=ExtResource("3_4wyf3")]
+
+[node name="Pawn" parent="PawnManager" unique_id=825987543 instance=ExtResource("1_nnsk1")]
+
+[node name="GameManager" parent="." unique_id=653330611 instance=ExtResource("5_71j4m")]

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://khscwccx0l16"]
+
+[ext_resource type="PackedScene" uid="uid://bhdrhvigh1psh" path="res://scenes/pawn.tscn" id="1_qgfxh"]
+[ext_resource type="Script" uid="uid://bkhq807x53y7v" path="res://scripts/trash_heap.gd" id="2_dpsjh"]
+[ext_resource type="Texture2D" uid="uid://b85p454wbvk2y" path="res://sprites/aseprite-files/trash-heap.png" id="2_y8dew"]
+
+[node name="TrashHeap" unique_id=825987543 instance=ExtResource("1_qgfxh")]
+script = ExtResource("2_dpsjh")
+
+[node name="RingSprite" parent="." index="0" unique_id=1452702951]
+position = Vector2(1, 4)
+
+[node name="Sprite2D" parent="." index="1" unique_id=1280836469]
+position = Vector2(1, 2)
+texture = ExtResource("2_y8dew")

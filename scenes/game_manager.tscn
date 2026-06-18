@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ddgqymkicsloa"]
+
+[ext_resource type="Script" uid="uid://xn6b7wjwt5fs" path="res://scripts/game_manager.gd" id="1_hwd4i"]
+
+[node name="GameManager" type="Node2D" unique_id=653330611]
+script = ExtResource("1_hwd4i")

@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dtc8t42r1qf4x"]
+
+[ext_resource type="Script" uid="uid://cmfm8ckgpal1f" path="res://scripts/pawn_manager.gd" id="1_a5tw1"]
+[ext_resource type="PackedScene" uid="uid://bhdrhvigh1psh" path="res://scenes/pawn.tscn" id="2_ddqmp"]
+[ext_resource type="PackedScene" uid="uid://khscwccx0l16" path="res://scenes/trash_heap.tscn" id="3_6ip62"]
+
+[node name="PawnManager" type="Node2D" unique_id=1431870210]
+script = ExtResource("1_a5tw1")
+pawn_scene = ExtResource("2_ddqmp")
+trash_heap_scene = ExtResource("3_6ip62")

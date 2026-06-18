@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bhdrhvigh1psh"]
+
+[ext_resource type="Script" uid="uid://xa8cr6a7nqgj" path="res://scripts/pawn.gd" id="1_ccfo0"]
+[ext_resource type="Texture2D" uid="uid://chtbw4cqltdj" path="res://sprites/aseprite-files/trash-heap_ring.png" id="3_eqwak"]
+[ext_resource type="Texture2D" uid="uid://bl5b46hq5404h" path="res://sprites/aseprite-files/pawn.png" id="3_w61pg"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eqwak"]
+radius = 20.0
+
+[node name="Pawn" type="CharacterBody2D" unique_id=825987543]
+input_pickable = true
+motion_mode = 1
+script = ExtResource("1_ccfo0")
+
+[node name="RingSprite" type="Sprite2D" parent="." unique_id=1452702951]
+visible = false
+texture = ExtResource("3_eqwak")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1280836469]
+texture = ExtResource("3_w61pg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1993346402]
+shape = SubResource("CircleShape2D_eqwak")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]
